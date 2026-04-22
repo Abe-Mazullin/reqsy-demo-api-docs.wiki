@@ -62,3 +62,5 @@
 ## Результат
 
 После успешного входа или регистрации пользователь получает доступ к функциям системы в соответствии со своей ролью.
+
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2298bff6-3b32-4683-9d8a-967bd0c1275a" />
