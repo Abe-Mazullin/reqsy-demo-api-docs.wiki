@@ -26,8 +26,4 @@
 - логотип;
 - статус.
 
-## Практическое значение
-
-Организация служит основным рабочим контекстом для заявок, локаций и других связанных сущностей системы.
-
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/677d1df4-390d-4057-a605-cfe05b2ed4e9" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/53f19db6-ef6a-4839-992e-b35e8b4fb2d4" />
