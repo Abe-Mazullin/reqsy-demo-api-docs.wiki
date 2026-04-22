@@ -48,4 +48,4 @@
 - доступны ли нужные разделы;
 - не требуется ли дополнительная настройка организации.
 
-<img width="auto height="auto" alt="image" src="https://github.com/user-attachments/assets/193f41b8-19ff-42ae-89fb-addb23ea956e" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/193f41b8-19ff-42ae-89fb-addb23ea956e" />
