@@ -27,27 +27,26 @@
 
 ## Пользовательские разделы
 
-- [About System](About%20System)
-- [Login-and-Registration](Login-and-Registration)
-- [User-Cabinet](User-Cabinet)
-- [User Profile](User%20Profile)
-- [Organizations](Organizations)
-- [Locations](Locations)
-- [Working-with-Tickets](Working-with-Tickets)
-- [Ticket Statuses and Chat](Ticket%20Statuses%20and%20Chat)
-- [Support](Support)
-- [Notifications](Notifications)
-- [FAQ](FAQ)
+- [About System](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/About-System)
+- [Login-and-Registration](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Login‐and‐Registration)
+- [User-Cabinet](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/User‐Cabinet)
+- [User Profile](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/User-Profile)
+- [Organizations](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Organizations)
+- [Locations](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Locations)
+- [Working-with-Tickets](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Working‐with‐Tickets)
+- [Ticket Statuses and Chat](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Ticket-Statuses-and-Chat)
+- [Support](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Support)
+- [Notifications](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/Notifications)
+- [FAQ](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/FAQ)
 
 ## Технический демонстрационный раздел
 
-- [API Quick Start](API%20Quick%20Start)
-- [API Reference](API%20Reference)
-
+- [API Quick Start](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/API-Quick-Start)
+- [API Reference](https://github.com/Abe-Mazullin/reqsy-demo-api-docs/wiki/API-Reference)
 
 ## Как пользоваться этой документацией
 
-Рекомендуется начинать просмотр с разделов **About System** и **Getting Started**, после чего переходить к тематическим страницам по нужным функциям. Если требуется изучить порядок работы с заявками, следует открыть разделы **Working-with-Tickets** и **Ticket Statuses and Chat**. Если нужна информация по уведомлениям или обращениям, можно перейти в разделы **Notifications** и **Support**.
+Рекомендуется начинать просмотр с раздела **About System**, после чего переходить к тематическим страницам по нужным функциям. Для изучения порядка входа в систему следует открыть раздел **Login-and-Registration**. Для работы с заявками используются страницы **Working-with-Tickets** и **Ticket Statuses and Chat**. Если требуется информация по обращениям и событиям системы, следует перейти в разделы **Support** и **Notifications**.
 
 ## Примечание
 
