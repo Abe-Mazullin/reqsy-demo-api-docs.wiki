@@ -36,4 +36,4 @@ ReqSy — это система для работы с заявками, орг�
 - централизовать взаимодействие участников процесса;
 - хранить переписку и историю изменений внутри системы.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/044ddaca-a50c-451b-9455-274091eb8edf" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/4a584169-e299-4abf-b4b1-53047b3031b7" />
