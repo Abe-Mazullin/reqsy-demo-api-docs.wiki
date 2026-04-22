@@ -27,22 +27,23 @@
 
 ## Пользовательские разделы
 
-- [About System](About-System)
+- [About System](About%20System)
 - [Login-and-Registration](Login-and-Registration)
 - [User-Cabinet](User-Cabinet)
-- [User Profile](User-Profile)
+- [User Profile](User%20Profile)
 - [Organizations](Organizations)
 - [Locations](Locations)
 - [Working-with-Tickets](Working-with-Tickets)
-- [Ticket Statuses and Chat](Ticket-Statuses-and-Chat)
+- [Ticket Statuses and Chat](Ticket%20Statuses%20and%20Chat)
 - [Support](Support)
 - [Notifications](Notifications)
 - [FAQ](FAQ)
 
 ## Технический демонстрационный раздел
 
-- [API Quick Start](API-Quick-Start)
-- [API Reference](API-Reference)
+- [API Quick Start](API%20Quick%20Start)
+- [API Reference](API%20Reference)
+
 
 ## Как пользоваться этой документацией
 
