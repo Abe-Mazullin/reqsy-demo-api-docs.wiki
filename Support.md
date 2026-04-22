@@ -37,4 +37,4 @@
 
 Раздел поддержки позволяет централизованно фиксировать вопросы пользователей и сохранять историю взаимодействия с сервисной командой.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/af49c7f9-4e10-4b41-8edf-d41898b3b19b" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/af49c7f9-4e10-4b41-8edf-d41898b3b19b" />
