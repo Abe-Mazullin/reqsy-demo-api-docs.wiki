@@ -28,7 +28,6 @@
 ## Пользовательские разделы
 
 - [About System](About-System)
-- [Getting Started](Getting-Started)
 - [Login-and-Registration](Login-and-Registration)
 - [User-Cabinet](User-Cabinet)
 - [User Profile](User-Profile)
