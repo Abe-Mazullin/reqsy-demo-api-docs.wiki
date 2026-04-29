@@ -80,4 +80,4 @@
 
 После сохранения обновлённые данные используются в кабинете, заявках, чате и уведомлениях.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/7fca6388-acaa-4b1a-9c31-d315fccf4348" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/27fb2143-e365-4d43-9f21-69e64575f715" />
