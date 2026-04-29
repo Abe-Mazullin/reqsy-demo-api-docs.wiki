@@ -68,4 +68,4 @@
 
 Правильно настроенные уведомления помогают быстрее реагировать на изменения в заявках и не терять важные события.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/9fba88e8-59ba-47a7-9d6e-378e9f550fcd" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/ecb42eda-2304-4a19-a053-90773f78ed88" />
