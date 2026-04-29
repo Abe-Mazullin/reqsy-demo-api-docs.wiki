@@ -75,4 +75,4 @@
 
 После успешного входа пользователь попадает в личный кабинет и получает доступ к разделам, которые доступны его роли.
 
-<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/2298bff6-3b32-4683-9d8a-967bd0c1275a" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/04d4641d-c141-45c3-ab83-1eb336b61be4" />
